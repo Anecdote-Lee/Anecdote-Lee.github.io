@@ -1,4 +1,225 @@
----
-layout: home
-author_profile: true
----
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- ✏️ 이름으로 바꾸세요 -->
+  <title>Junseo Lee</title>
+  <meta name="description" content="Junseo Lee — medical student and AI researcher working on medical image analysis" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // 첫 화면 깜빡임 없이 테마 적용
+    (function () {
+      var t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand">Junseo Lee</a>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+                    <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+                  </ul>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="다크/라이트 모드 전환">
+          <span class="knob"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ PROFILE ============ -->
+    <section id="about" class="profile">
+      <div class="profile-left">
+        <!-- ✏️ images/profile.jpg 에 사진을 넣고 아래 src를 바꾸세요 -->
+        <img class="avatar" src="images/profile.jpg" alt="Junseo Lee" />
+        <div class="icon-links">
+          <a href="mailto:junseo0710@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </a>
+          <a href="cv.pdf" aria-label="CV" title="CV">
+            <svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h8M9 16h8" stroke="currentColor" stroke-width="2"/></svg>
+          </a>
+          <a href="https://scholar.google.com/" aria-label="Google Scholar" title="Google Scholar">
+            <svg viewBox="0 0 24 24"><path d="M12 3 1 10l11 7 9-5.7V17h2v-7z" fill="currentColor"/><path d="M5 13.5V18c2 2 12 2 14 0v-4.5L12 18z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2 9h4v12H2zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 3V21H9z"/></svg>
+          </a>
+          <a href="https://github.com/Anecdote-Lee" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5.1 18.3 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="profile-right">
+        <h1>Junseo Lee <span class="kor">이준서</span></h1>
+        <p class="tagline">Medical Student at <a href="https://www.cnu.ac.kr">Chungnam National University</a> · Aspiring Physician-Scientist</p>
+
+        <p>
+          I am a medical student at the <a href="https://www.cnu.ac.kr">College of Medicine, Chungnam National University</a>.
+          Before medical school, I studied <strong>Computer Science</strong> and <strong>Bio &amp; Brain Engineering</strong> at
+          <a href="https://www.kaist.ac.kr">KAIST</a>. I want to build AI that brings direct value to patients,
+          grounded in the unmet needs I see in the clinic.
+        </p>
+        <p>
+          My research interest is <strong>medical image analysis</strong>, especially applying and validating
+          <strong>vision-language models (VLMs)</strong> with clear clinical value. I published a first-author paper on
+          translating colonoscopy images between imaging modalities with style transfer. Outside research, I have led
+          AI development for a commercial service and worked as an AI developer during my military service. I currently lead
+          <a href="https://cnucomet.co.kr/">COMET</a>, the programming and startup club at my medical school.
+        </p>
+
+        <div class="buttons">
+          <a class="btn primary" href="cv.pdf">Curriculum Vitae</a>
+          <a class="btn" href="mailto:junseo0710@gmail.com">Mail</a>
+          <a class="btn" href="https://github.com/Anecdote-Lee">GitHub</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <article class="pub">
+        <div class="pub-venue">TIGE 2025</div>
+        <div>
+          <h3>White Light Imaging to Narrow Band Imaging via Style Transfer: A Feasibility Test for Enhancing Colonoscopic Diagnostics</h3>
+          <p class="authors"><u>Jun Seo Lee</u>, Dongheon Lee, Eun Hyo Jin, Hae Yeon Kang, Ji Yeon Seo, Ji Min Choi</p>
+          <p class="venue">Techniques and Innovations in Gastrointestinal Endoscopy, 27(3), 250927, 2025</p>
+          <p class="desc">Used CycleGAN-based style transfer to translate between white light and narrow band imaging in colonoscopy. The results suggest synthetic images can ease data imbalance and recover diagnostic information from a single modality.</p>
+          <div class="pub-links"><a href="https://doi.org/10.1016/j.tige.2025.250927">Paper</a></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-head"><h3>Chungnam National University, College of Medicine</h3><span class="date">2021 – Present</span></div>
+          <p>M.D. Program · Completed pre-medical course (2 years); 2nd year of medical course</p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>KAIST</h3><span class="date">2018 – 2020</span></div>
+          <p>School of Computing · Left in third year to enter medical school</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <h4 class="sub">Research</h4>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-head"><h3>Lab of 이동헌 교수님 · Chungnam National University</h3><span class="date">Feb 2024 – Jul 2024</span></div>
+          <p>Research Student</p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>Nicolaus Copernicus University, Collegium Medicum in Bydgoszcz</h3><span class="date">Jan 2024</span></div>
+          <p>Development of topographic elements of the skull in the human fetus <span class="muted">(with Dr. Mateusz Badura)</span></p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>Smart Medicine Research · Chungnam National University</h3><span class="date">Sep 2022 – Dec 2022</span></div>
+          <p>Analysis of the association between COVID-19 and interleukin-10 <span class="muted">(Advisor: 조은경 교수님)</span></p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>MRC Summer Sub-internship · Chungnam National University</h3><span class="date">Jul 2022 – Aug 2022</span></div>
+          <p>Domain adaptation between NBI and white light endoscopy frames <span class="muted">(Advisor: 이동헌 교수님)</span></p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>Chungnam National University</h3><span class="date">Aug 2021 – Nov 2021</span></div>
+          <p>AI-based motion estimation for evaluating epilepsy animal models <span class="muted">(Advisor: 박진봉 교수님)</span></p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>KAIST Individual Study</h3><span class="date">Jan 2020 – Feb 2020</span></div>
+          <p>Predicting drug effects on stomach cancer using the CODA system</p>
+        </div>
+      </div>
+      <h4 class="sub">Leadership</h4>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-head"><h3><a href="https://cnucomet.co.kr/">COMET</a> · CNU College of Medicine</h3><span class="date">Feb 2026 – Present</span></div>
+          <p>President · Programming and startup club for medical students (Medical &amp; AI &amp; Programming &amp; StartUp). Built and runs the club's web services.</p>
+        </div>
+      </div>
+      <h4 class="sub">Work &amp; Service</h4>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-head"><h3>Republic of Korea Armed Forces</h3><span class="date">Jul 2024 – Jan 2026</span></div>
+          <p>AI Developer (specialist soldier) · Military service</p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>Speachers · AI interview preparation service</h3><span class="date">May 2025 – Dec 2025</span></div>
+          <p>AI Development Team Lead · STT APIs, LLM prompt engineering, commercial service development and operation</p>
+        </div>
+        <div class="item">
+          <div class="item-head"><h3>KAIST CS496 Madcamp</h3><span class="date">Summer 2019</span></div>
+          <p>Intensive coding camp · App and web development</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <a class="card" href="https://cnucomet.co.kr/">
+          <div class="card-tag">Web · FastAPI</div>
+          <h3>COMET Homepage</h3>
+          <p>Official site for COMET with club info, activity records and an application form. FastAPI, SQLite, AWS.</p>
+        </a>
+        <a class="card" href="https://pf.kakao.com/_IPXKX">
+          <div class="card-tag">KakaoTalk · Chatbot</div>
+          <h3>CNUH Cafeteria Menu Bot</h3>
+          <p>KakaoTalk chatbot that answers with the CNU Hospital staff cafeteria menu. Used by 130+ people.</p>
+        </a>
+        <a class="card" href="https://cnuh.kro.kr">
+          <div class="card-tag">Web · OCR</div>
+          <h3>충병직식 Menu (Web)</h3>
+          <p>Daily staff cafeteria menu for CNU Hospital, parsed from menu images with Naver Clova OCR. FastAPI, PostgreSQL.</p>
+        </a>
+        <a class="card" href="#publications">
+          <div class="card-tag">Medical Imaging</div>
+          <h3>WLI ↔ NBI Style Transfer</h3>
+          <p>CycleGAN-based translation between colonoscopy imaging modalities (first-author paper).</p>
+        </a>
+        <a class="card" href="#experience">
+          <div class="card-tag">Computer Vision</div>
+          <h3>Motion Estimation for Epilepsy Models</h3>
+          <p>AI-based motion estimation to evaluate epilepsy animal models.</p>
+        </a>
+        <a class="card" href="#experience">
+          <div class="card-tag">LLM · Product</div>
+          <h3>Speachers</h3>
+          <p>AI interview preparation service. Led AI development with STT and LLM APIs.</p>
+        </a>
+        <a class="card" href="#experience">
+          <div class="card-tag">App · Web</div>
+          <h3>KAIST Madcamp</h3>
+          <p>Built apps and web services in an intensive coding camp.</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Junseo Lee · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
